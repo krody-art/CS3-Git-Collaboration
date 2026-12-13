@@ -5,4 +5,4 @@ while True:                                       #Loops the second line until t
       print("Username cannot be empty.")
     else:                                                            #Executes if first condition is false
       print(f"Welcome {username}, What can I do for you today?")
-      break                                                         #Stops the programming from repeating
+      break                                                          #Stops the programming from repeating
