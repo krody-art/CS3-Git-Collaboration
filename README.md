@@ -1,7 +1,7 @@
 # CS3-Git-Collaboration.
 This repository discovers the two developer's innovative skills in technology and programming.
 
-## A. [Greet.py](CS3-Git-Collaboration/feature-greeting.py) Instructions:
+## A. Greet.py Instructions:
 The Python greeting program requires the user to input a name, then displays an output that greets the user using their name. To run this program you must:
 1. Open the greet.py file.
 2. Enter the user's name as asked.
